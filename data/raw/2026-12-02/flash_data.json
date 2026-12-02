@@ -1,0 +1,105 @@
+{
+ "run_date": "2026-12-02",
+ "mode": "flash-15:35-IST",
+ "sections": {
+  "breadth_n500_weekly": {
+   "gainers": 264,
+   "losers": 231,
+   "note": "Nifty 500 universe at 15:35 IST; the evening run computes all-NSE breadth"
+  },
+  "nifty100_top_gainers": [
+   {
+    "symbol": "VAML",
+    "name": "Vedanta Aluminium Metal Ltd.",
+    "weekly_pct": 14.22,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "SOLARINDS",
+    "name": "Solar Industries India Ltd.",
+    "weekly_pct": 12.23,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "ENRIN",
+    "name": "Siemens Energy India Ltd.",
+    "weekly_pct": 11.78,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "HAL",
+    "name": "Hindustan Aeronautics Ltd.",
+    "weekly_pct": 10.62,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "BOSCHLTD",
+    "name": "Bosch Ltd.",
+    "weekly_pct": 9.53,
+    "deliv_week_vs_month": "evening run"
+   }
+  ],
+  "nifty100_top_losers": [
+   {
+    "symbol": "TECHM",
+    "name": "Tech Mahindra Ltd.",
+    "weekly_pct": -49.67,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "ADANIGREEN",
+    "name": "Adani Green Energy Ltd.",
+    "weekly_pct": -10.59,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "HYUNDAI",
+    "name": "Hyundai Motor India Ltd.",
+    "weekly_pct": -7.29,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "SHRIRAMFIN",
+    "name": "Shriram Finance Ltd.",
+    "weekly_pct": -6.98,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "TATACONSUM",
+    "name": "Tata Consumer Products Ltd.",
+    "weekly_pct": -6.22,
+    "deliv_week_vs_month": "evening run"
+   }
+  ],
+  "week_52w_highs_nifty200": [
+   "360 ONE WAM Ltd.",
+   "Bajaj Holdings & Investment Ltd.",
+   "Bank of Maharashtra",
+   "Bosch Ltd.",
+   "DLF Ltd.",
+   "Divi's Laboratories Ltd.",
+   "Eternal Ltd.",
+   "Federal Bank Ltd.",
+   "Glenmark Pharmaceuticals Ltd.",
+   "Hindustan Aeronautics Ltd.",
+   "ICICI Bank Ltd.",
+   "Laurus Labs Ltd.",
+   "Mankind Pharma Ltd.",
+   "Marico Ltd.",
+   "Meesho Ltd.",
+   "Oberoi Realty Ltd.",
+   "Phoenix Mills Ltd.",
+   "Prestige Estates Projects Ltd.",
+   "Radico Khaitan Ltd",
+   "Tech Mahindra Ltd."
+  ],
+  "week_52w_lows_nifty200": [
+   "KEI Industries Ltd.",
+   "Tech Mahindra Ltd."
+  ]
+ },
+ "errors": [],
+ "base_day": "2026-11-25",
+ "sessions_loaded": 250,
+ "live_quotes": 498
+}
