@@ -1,0 +1,540 @@
+{
+ "run_date": "2026-12-04",
+ "week_ending": "2026-12-04",
+ "sections": {
+  "market_breadth": {
+   "total_gainers": 1414,
+   "total_losers": 1338,
+   "universe": "all NSE EQ-series stocks, weekly close vs close"
+  },
+  "nifty100_top_gainers": [
+   {
+    "symbol": "VAML",
+    "name": "Vedanta Aluminium Metal Ltd.",
+    "weekly_pct": 5.75,
+    "weekly_pct_fri_to_fri": 8.99,
+    "deliv_week_vs_month": 1.6
+   },
+   {
+    "symbol": "DIVISLAB",
+    "name": "Divi's Laboratories Ltd.",
+    "weekly_pct": 5.61,
+    "weekly_pct_fri_to_fri": 11.08,
+    "deliv_week_vs_month": 0.9
+   },
+   {
+    "symbol": "AXISBANK",
+    "name": "Axis Bank Ltd.",
+    "weekly_pct": 3.74,
+    "weekly_pct_fri_to_fri": 4.56,
+    "deliv_week_vs_month": 1.0
+   },
+   {
+    "symbol": "KOTAKBANK",
+    "name": "Kotak Mahindra Bank Ltd.",
+    "weekly_pct": 3.6,
+    "weekly_pct_fri_to_fri": 5.99,
+    "deliv_week_vs_month": 0.9
+   },
+   {
+    "symbol": "ADANIPORTS",
+    "name": "Adani Ports and Special Economic Zone Ltd.",
+    "weekly_pct": 3.4,
+    "weekly_pct_fri_to_fri": 1.97,
+    "deliv_week_vs_month": 1.2
+   }
+  ],
+  "nifty100_top_losers": [
+   {
+    "symbol": "ULTRACEMCO",
+    "name": "UltraTech Cement Ltd.",
+    "weekly_pct": -7.4,
+    "weekly_pct_fri_to_fri": -5.64,
+    "deliv_week_vs_month": 1.2
+   },
+   {
+    "symbol": "GRASIM",
+    "name": "Grasim Industries Ltd.",
+    "weekly_pct": -6.58,
+    "weekly_pct_fri_to_fri": -3.14,
+    "deliv_week_vs_month": 1.3
+   },
+   {
+    "symbol": "POWERGRID",
+    "name": "Power Grid Corporation of India Ltd.",
+    "weekly_pct": -6.51,
+    "weekly_pct_fri_to_fri": -2.48,
+    "deliv_week_vs_month": 1.5
+   },
+   {
+    "symbol": "AMBUJACEM",
+    "name": "Ambuja Cements Ltd.",
+    "weekly_pct": -6.36,
+    "weekly_pct_fri_to_fri": -4.49,
+    "deliv_week_vs_month": 0.5
+   },
+   {
+    "symbol": "BPCL",
+    "name": "Bharat Petroleum Corporation Ltd.",
+    "weekly_pct": -6.13,
+    "weekly_pct_fri_to_fri": -5.23,
+    "deliv_week_vs_month": 1.3
+   }
+  ],
+  "delivery_rising": [
+   {
+    "symbol": "INDIACEM",
+    "name": "India Cements Ltd.",
+    "week_avg_pct": 50.58,
+    "month_avg_pct": 29.45,
+    "six_month_avg_pct": 40.26,
+    "ratio": 1.72,
+    "recent_listing": false
+   },
+   {
+    "symbol": "WELSPUNLIV",
+    "name": "Welspun Living Ltd.",
+    "week_avg_pct": 42.91,
+    "month_avg_pct": 26.45,
+    "six_month_avg_pct": 35.8,
+    "ratio": 1.62,
+    "recent_listing": false
+   },
+   {
+    "symbol": "IFCI",
+    "name": "IFCI Ltd.",
+    "week_avg_pct": 36.18,
+    "month_avg_pct": 23.45,
+    "six_month_avg_pct": 22.73,
+    "ratio": 1.54,
+    "recent_listing": false
+   },
+   {
+    "symbol": "PIIND",
+    "name": "PI Industries Ltd.",
+    "week_avg_pct": 60.06,
+    "month_avg_pct": 39.93,
+    "six_month_avg_pct": 47.85,
+    "ratio": 1.5,
+    "recent_listing": false
+   },
+   {
+    "symbol": "WAAREEENER",
+    "name": "Waaree Energies Ltd.",
+    "week_avg_pct": 47.51,
+    "month_avg_pct": 31.59,
+    "six_month_avg_pct": 40.14,
+    "ratio": 1.5,
+    "recent_listing": false
+   }
+  ],
+  "delivery_falling": [
+   {
+    "symbol": "HEGAM",
+    "name": "HEG Advanced Materials Ltd.",
+    "week_avg_pct": 16.04,
+    "month_avg_pct": 34.0,
+    "six_month_avg_pct": 38.4,
+    "ratio": 0.47,
+    "recent_listing": true
+   },
+   {
+    "symbol": "TATAINVEST",
+    "name": "Tata Investment Corporation Ltd.",
+    "week_avg_pct": 22.19,
+    "month_avg_pct": 38.93,
+    "six_month_avg_pct": 38.2,
+    "ratio": 0.57,
+    "recent_listing": false
+   },
+   {
+    "symbol": "PFOCUS",
+    "name": "Prime Focus Ltd.",
+    "week_avg_pct": 8.3,
+    "month_avg_pct": 14.1,
+    "six_month_avg_pct": 27.05,
+    "ratio": 0.59,
+    "recent_listing": true
+   },
+   {
+    "symbol": "AFCONS",
+    "name": "Afcons Infrastructure Ltd.",
+    "week_avg_pct": 25.9,
+    "month_avg_pct": 42.97,
+    "six_month_avg_pct": 43.92,
+    "ratio": 0.6,
+    "recent_listing": false
+   },
+   {
+    "symbol": "URBANCO",
+    "name": "Urban Company Ltd.",
+    "week_avg_pct": 27.76,
+    "month_avg_pct": 43.34,
+    "six_month_avg_pct": 39.69,
+    "ratio": 0.64,
+    "recent_listing": false
+   }
+  ],
+  "delivery_rising_candidates": [
+   {
+    "symbol": "INDIACEM",
+    "name": "India Cements Ltd.",
+    "week_avg_pct": 50.58,
+    "month_avg_pct": 29.45,
+    "six_month_avg_pct": 40.26,
+    "ratio": 1.72,
+    "recent_listing": false
+   },
+   {
+    "symbol": "WELSPUNLIV",
+    "name": "Welspun Living Ltd.",
+    "week_avg_pct": 42.91,
+    "month_avg_pct": 26.45,
+    "six_month_avg_pct": 35.8,
+    "ratio": 1.62,
+    "recent_listing": false
+   },
+   {
+    "symbol": "IFCI",
+    "name": "IFCI Ltd.",
+    "week_avg_pct": 36.18,
+    "month_avg_pct": 23.45,
+    "six_month_avg_pct": 22.73,
+    "ratio": 1.54,
+    "recent_listing": false
+   },
+   {
+    "symbol": "PIIND",
+    "name": "PI Industries Ltd.",
+    "week_avg_pct": 60.06,
+    "month_avg_pct": 39.93,
+    "six_month_avg_pct": 47.85,
+    "ratio": 1.5,
+    "recent_listing": false
+   },
+   {
+    "symbol": "WAAREEENER",
+    "name": "Waaree Energies Ltd.",
+    "week_avg_pct": 47.51,
+    "month_avg_pct": 31.59,
+    "six_month_avg_pct": 40.14,
+    "ratio": 1.5,
+    "recent_listing": false
+   },
+   {
+    "symbol": "ALKEM",
+    "name": "Alkem Laboratories Ltd.",
+    "week_avg_pct": 64.17,
+    "month_avg_pct": 43.07,
+    "six_month_avg_pct": 54.42,
+    "ratio": 1.49,
+    "recent_listing": false
+   },
+   {
+    "symbol": "CARTRADE",
+    "name": "Cartrade Tech Ltd.",
+    "week_avg_pct": 52.59,
+    "month_avg_pct": 35.65,
+    "six_month_avg_pct": 36.13,
+    "ratio": 1.48,
+    "recent_listing": false
+   },
+   {
+    "symbol": "OLAELEC",
+    "name": "Ola Electric Mobility Ltd.",
+    "week_avg_pct": 29.76,
+    "month_avg_pct": 20.45,
+    "six_month_avg_pct": 22.52,
+    "ratio": 1.46,
+    "recent_listing": false
+   },
+   {
+    "symbol": "BSOFT",
+    "name": "Birlasoft Ltd.",
+    "week_avg_pct": 50.44,
+    "month_avg_pct": 35.07,
+    "six_month_avg_pct": 41.71,
+    "ratio": 1.44,
+    "recent_listing": false
+   },
+   {
+    "symbol": "GABRIEL",
+    "name": "Gabriel India Ltd.",
+    "week_avg_pct": 48.74,
+    "month_avg_pct": 34.21,
+    "six_month_avg_pct": 37.44,
+    "ratio": 1.42,
+    "recent_listing": false
+   },
+   {
+    "symbol": "TTML",
+    "name": "Tata Teleservices (Maharashtra) Ltd.",
+    "week_avg_pct": 32.48,
+    "month_avg_pct": 22.96,
+    "six_month_avg_pct": 34.0,
+    "ratio": 1.41,
+    "recent_listing": false
+   },
+   {
+    "symbol": "INOXWIND",
+    "name": "Inox Wind Ltd.",
+    "week_avg_pct": 38.51,
+    "month_avg_pct": 28.37,
+    "six_month_avg_pct": 35.41,
+    "ratio": 1.36,
+    "recent_listing": false
+   },
+   {
+    "symbol": "RRKABEL",
+    "name": "R R Kabel Ltd.",
+    "week_avg_pct": 51.24,
+    "month_avg_pct": 37.56,
+    "six_month_avg_pct": 42.53,
+    "ratio": 1.36,
+    "recent_listing": false
+   },
+   {
+    "symbol": "HBLENGINE",
+    "name": "HBL Engineering Ltd.",
+    "week_avg_pct": 51.71,
+    "month_avg_pct": 39.38,
+    "six_month_avg_pct": 40.57,
+    "ratio": 1.31,
+    "recent_listing": false
+   },
+   {
+    "symbol": "DATAPATTNS",
+    "name": "Data Patterns (India) Ltd.",
+    "week_avg_pct": 27.37,
+    "month_avg_pct": 21.07,
+    "six_month_avg_pct": 24.27,
+    "ratio": 1.3,
+    "recent_listing": false
+   }
+  ],
+  "delivery_falling_candidates": [
+   {
+    "symbol": "HEGAM",
+    "name": "HEG Advanced Materials Ltd.",
+    "week_avg_pct": 16.04,
+    "month_avg_pct": 34.0,
+    "six_month_avg_pct": 38.4,
+    "ratio": 0.47,
+    "recent_listing": true
+   },
+   {
+    "symbol": "TATAINVEST",
+    "name": "Tata Investment Corporation Ltd.",
+    "week_avg_pct": 22.19,
+    "month_avg_pct": 38.93,
+    "six_month_avg_pct": 38.2,
+    "ratio": 0.57,
+    "recent_listing": false
+   },
+   {
+    "symbol": "PFOCUS",
+    "name": "Prime Focus Ltd.",
+    "week_avg_pct": 8.3,
+    "month_avg_pct": 14.1,
+    "six_month_avg_pct": 27.05,
+    "ratio": 0.59,
+    "recent_listing": true
+   },
+   {
+    "symbol": "AFCONS",
+    "name": "Afcons Infrastructure Ltd.",
+    "week_avg_pct": 25.9,
+    "month_avg_pct": 42.97,
+    "six_month_avg_pct": 43.92,
+    "ratio": 0.6,
+    "recent_listing": false
+   },
+   {
+    "symbol": "URBANCO",
+    "name": "Urban Company Ltd.",
+    "week_avg_pct": 27.76,
+    "month_avg_pct": 43.34,
+    "six_month_avg_pct": 39.69,
+    "ratio": 0.64,
+    "recent_listing": false
+   },
+   {
+    "symbol": "TECHNOE",
+    "name": "Techno Electric & Engineering Company Ltd.",
+    "week_avg_pct": 31.24,
+    "month_avg_pct": 47.9,
+    "six_month_avg_pct": 50.57,
+    "ratio": 0.65,
+    "recent_listing": false
+   },
+   {
+    "symbol": "TEJASNET",
+    "name": "Tejas Networks Ltd.",
+    "week_avg_pct": 20.84,
+    "month_avg_pct": 31.4,
+    "six_month_avg_pct": 26.72,
+    "ratio": 0.66,
+    "recent_listing": false
+   },
+   {
+    "symbol": "BRIGADE",
+    "name": "Brigade Enterprises Ltd.",
+    "week_avg_pct": 30.07,
+    "month_avg_pct": 44.68,
+    "six_month_avg_pct": 42.11,
+    "ratio": 0.67,
+    "recent_listing": false
+   },
+   {
+    "symbol": "MTARTECH",
+    "name": "MTAR Technologies Ltd.",
+    "week_avg_pct": 37.13,
+    "month_avg_pct": 55.17,
+    "six_month_avg_pct": 45.67,
+    "ratio": 0.67,
+    "recent_listing": true
+   },
+   {
+    "symbol": "BEML",
+    "name": "BEML Ltd.",
+    "week_avg_pct": 21.89,
+    "month_avg_pct": 32.15,
+    "six_month_avg_pct": 36.47,
+    "ratio": 0.68,
+    "recent_listing": false
+   },
+   {
+    "symbol": "CMPDI",
+    "name": "Central Mine Planning & Design Institute Ltd.",
+    "week_avg_pct": 30.09,
+    "month_avg_pct": 43.37,
+    "six_month_avg_pct": 43.05,
+    "ratio": 0.69,
+    "recent_listing": false
+   },
+   {
+    "symbol": "CIEINDIA",
+    "name": "CIE Automotive India Ltd.",
+    "week_avg_pct": 37.46,
+    "month_avg_pct": 52.41,
+    "six_month_avg_pct": 54.91,
+    "ratio": 0.71,
+    "recent_listing": false
+   },
+   {
+    "symbol": "JSWCEMENT",
+    "name": "JSW Cement Ltd.",
+    "week_avg_pct": 35.54,
+    "month_avg_pct": 50.02,
+    "six_month_avg_pct": 53.32,
+    "ratio": 0.71,
+    "recent_listing": false
+   },
+   {
+    "symbol": "GODFRYPHLP",
+    "name": "Godfrey Phillips India Ltd.",
+    "week_avg_pct": 23.49,
+    "month_avg_pct": 32.41,
+    "six_month_avg_pct": 33.56,
+    "ratio": 0.72,
+    "recent_listing": false
+   },
+   {
+    "symbol": "MMTC",
+    "name": "MMTC Ltd.",
+    "week_avg_pct": 27.18,
+    "month_avg_pct": 37.95,
+    "six_month_avg_pct": 34.77,
+    "ratio": 0.72,
+    "recent_listing": false
+   }
+  ],
+  "benchmark_indices_official": {
+   "Nifty 50": {
+    "close": 25698.9,
+    "close_date": "2026-12-04",
+    "weekly_pct": 0.36
+   },
+   "Nifty Bank": {
+    "close": 64118.75,
+    "close_date": "2026-12-04",
+    "weekly_pct": 1.71
+   }
+  },
+  "week_52w_highs_nifty200": [
+   "360 ONE WAM Ltd.",
+   "Apollo Hospitals Enterprise Ltd.",
+   "Aurobindo Pharma Ltd.",
+   "Axis Bank Ltd.",
+   "Bajaj Holdings & Investment Ltd.",
+   "Bank of Maharashtra",
+   "Billionbrains Garage Ventures Ltd.",
+   "Bosch Ltd.",
+   "DLF Ltd.",
+   "Divi's Laboratories Ltd.",
+   "Eternal Ltd.",
+   "FSN E-Commerce Ventures Ltd.",
+   "Federal Bank Ltd.",
+   "Glenmark Pharmaceuticals Ltd.",
+   "Hindustan Aeronautics Ltd.",
+   "ICICI Bank Ltd.",
+   "Laurus Labs Ltd.",
+   "Mankind Pharma Ltd.",
+   "Marico Ltd.",
+   "Meesho Ltd.",
+   "Oberoi Realty Ltd.",
+   "Phoenix Mills Ltd.",
+   "Prestige Estates Projects Ltd.",
+   "Radico Khaitan Ltd",
+   "Tech Mahindra Ltd."
+  ],
+  "week_52w_lows_nifty200": [
+   "Container Corporation of India Ltd.",
+   "Swiggy Ltd.",
+   "Tech Mahindra Ltd."
+  ],
+  "fii_fno_week": {
+   "index futures": 751.11,
+   "index options": 48040.8,
+   "stock futures": 6362.31,
+   "stock options": -1622.88
+  },
+  "fii_fno_days_covered": [
+   "2026-12-04",
+   "2026-12-03",
+   "2026-12-02",
+   "2026-12-01",
+   "2026-11-30"
+  ],
+  "fii_fno_note": "Net buy-sell per segment from NSE daily fii_stats files. DII F&O and YTD splits still come from Trendlyne or user upload.",
+  "upcoming_nifty50_results": [],
+  "fii_dii_daily_raw": [
+   {
+    "buyValue": "16147.01",
+    "category": "DII",
+    "date": "04-Dec-2026",
+    "netValue": "743.19",
+    "sellValue": "15403.82"
+   },
+   {
+    "buyValue": "12452.48",
+    "category": "FII/FPI",
+    "date": "04-Dec-2026",
+    "netValue": "-456.31",
+    "sellValue": "12908.79"
+   }
+  ],
+  "fii_dii_week_cash": {
+   "fii_net_cr": -456.31,
+   "dii_net_cr": 743.19,
+   "days_covered": [
+    "2026-12-04"
+   ],
+   "note": "Complete only if all 5 sessions are covered by daily captures"
+  }
+ },
+ "errors": [],
+ "sessions_loaded": 250,
+ "latest_session": "2026-12-04",
+ "window_base_day": "2026-11-30"
+}
