@@ -1,0 +1,48 @@
+{
+ "run_date": "2026-12-09",
+ "mode": "flash-15:35-IST",
+ "sections": {
+  "breadth_n500_weekly": {
+   "gainers": 0,
+   "losers": 0,
+   "note": "Nifty 500 universe at 15:35 IST; the evening run computes all-NSE breadth"
+  },
+  "nifty100_top_gainers": [],
+  "nifty100_top_losers": [],
+  "week_52w_highs_nifty200": [
+   "360 ONE WAM Ltd.",
+   "Apollo Hospitals Enterprise Ltd.",
+   "Aurobindo Pharma Ltd.",
+   "Axis Bank Ltd.",
+   "Bank of India",
+   "Bank of Maharashtra",
+   "Billionbrains Garage Ventures Ltd.",
+   "Bosch Ltd.",
+   "Coforge Ltd.",
+   "Divi's Laboratories Ltd.",
+   "Dr. Reddy's Laboratories Ltd.",
+   "Eternal Ltd.",
+   "FSN E-Commerce Ventures Ltd.",
+   "GAIL (India) Ltd.",
+   "Glenmark Pharmaceuticals Ltd.",
+   "Hindustan Aeronautics Ltd.",
+   "Laurus Labs Ltd.",
+   "Mankind Pharma Ltd.",
+   "Marico Ltd.",
+   "Meesho Ltd."
+  ],
+  "week_52w_lows_nifty200": [
+   "Container Corporation of India Ltd.",
+   "Jubilant Foodworks Ltd.",
+   "KEI Industries Ltd.",
+   "Swiggy Ltd.",
+   "Tech Mahindra Ltd."
+  ]
+ },
+ "errors": [
+  "only 0/500 live quotes \u2014 Yahoo throttling? treat results as partial"
+ ],
+ "base_day": "2026-12-02",
+ "sessions_loaded": 250,
+ "live_quotes": 0
+}
