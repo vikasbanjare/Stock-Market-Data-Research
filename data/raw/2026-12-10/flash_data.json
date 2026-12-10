@@ -1,0 +1,110 @@
+{
+ "run_date": "2026-12-10",
+ "mode": "flash-15:35-IST",
+ "sections": {
+  "breadth_n500_weekly": {
+   "gainers": 277,
+   "losers": 218,
+   "note": "Nifty 500 universe at 15:35 IST; the evening run computes all-NSE breadth"
+  },
+  "nifty100_top_gainers": [
+   {
+    "symbol": "HCLTECH",
+    "name": "HCL Technologies Ltd.",
+    "weekly_pct": 15.28,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "ETERNAL",
+    "name": "Eternal Ltd.",
+    "weekly_pct": 7.47,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "TECHM",
+    "name": "Tech Mahindra Ltd.",
+    "weekly_pct": 7.14,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "INFY",
+    "name": "Infosys Ltd.",
+    "weekly_pct": 7.08,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "LTM",
+    "name": "LTM Ltd.",
+    "weekly_pct": 6.99,
+    "deliv_week_vs_month": "evening run"
+   }
+  ],
+  "nifty100_top_losers": [
+   {
+    "symbol": "TRENT",
+    "name": "Trent Ltd.",
+    "weekly_pct": -5.91,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "ADANIENSOL",
+    "name": "Adani Energy Solutions Ltd.",
+    "weekly_pct": -4.06,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "ADANIPOWER",
+    "name": "Adani Power Ltd.",
+    "weekly_pct": -3.97,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "MAXHEALTH",
+    "name": "Max Healthcare Institute Ltd.",
+    "weekly_pct": -3.93,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "ADANIGREEN",
+    "name": "Adani Green Energy Ltd.",
+    "weekly_pct": -3.66,
+    "deliv_week_vs_month": "evening run"
+   }
+  ],
+  "week_52w_highs_nifty200": [
+   "360 ONE WAM Ltd.",
+   "Apollo Hospitals Enterprise Ltd.",
+   "Aurobindo Pharma Ltd.",
+   "Axis Bank Ltd.",
+   "Bank of India",
+   "Bank of Maharashtra",
+   "Billionbrains Garage Ventures Ltd.",
+   "Bosch Ltd.",
+   "Coforge Ltd.",
+   "Divi's Laboratories Ltd.",
+   "Dr. Reddy's Laboratories Ltd.",
+   "Eternal Ltd.",
+   "FSN E-Commerce Ventures Ltd.",
+   "GAIL (India) Ltd.",
+   "Glenmark Pharmaceuticals Ltd.",
+   "Hindustan Aeronautics Ltd.",
+   "Indian Hotels Co. Ltd.",
+   "Laurus Labs Ltd.",
+   "Mankind Pharma Ltd.",
+   "Marico Ltd.",
+   "Meesho Ltd.",
+   "Motilal Oswal Financial Services Ltd.",
+   "Samvardhana Motherson International Ltd."
+  ],
+  "week_52w_lows_nifty200": [
+   "Container Corporation of India Ltd.",
+   "Jubilant Foodworks Ltd.",
+   "KEI Industries Ltd.",
+   "Swiggy Ltd."
+  ]
+ },
+ "errors": [],
+ "base_day": "2026-12-03",
+ "sessions_loaded": 250,
+ "live_quotes": 497
+}
