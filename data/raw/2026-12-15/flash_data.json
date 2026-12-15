@@ -1,0 +1,116 @@
+{
+ "run_date": "2026-12-15",
+ "mode": "flash-15:35-IST",
+ "sections": {
+  "breadth_n500_weekly": {
+   "gainers": 191,
+   "losers": 305,
+   "note": "Nifty 500 universe at 15:35 IST; the evening run computes all-NSE breadth"
+  },
+  "nifty100_top_gainers": [
+   {
+    "symbol": "ETERNAL",
+    "name": "Eternal Ltd.",
+    "weekly_pct": 7.7,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "SUNPHARMA",
+    "name": "Sun Pharmaceutical Industries Ltd.",
+    "weekly_pct": 6.39,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "BAJAJ-AUTO",
+    "name": "Bajaj Auto Ltd.",
+    "weekly_pct": 5.0,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "ZYDUSLIFE",
+    "name": "Zydus Lifesciences Ltd.",
+    "weekly_pct": 4.94,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "HDFCLIFE",
+    "name": "HDFC Life Insurance Company Ltd.",
+    "weekly_pct": 4.56,
+    "deliv_week_vs_month": "evening run"
+   }
+  ],
+  "nifty100_top_losers": [
+   {
+    "symbol": "VBL",
+    "name": "Varun Beverages Ltd.",
+    "weekly_pct": -7.43,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "GAIL",
+    "name": "GAIL (India) Ltd.",
+    "weekly_pct": -7.14,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "JINDALSTEL",
+    "name": "Jindal Steel Ltd.",
+    "weekly_pct": -5.4,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "INFY",
+    "name": "Infosys Ltd.",
+    "weekly_pct": -5.27,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "ADANIGREEN",
+    "name": "Adani Green Energy Ltd.",
+    "weekly_pct": -5.23,
+    "deliv_week_vs_month": "evening run"
+   }
+  ],
+  "week_52w_highs_nifty200": [
+   "360 ONE WAM Ltd.",
+   "Apollo Hospitals Enterprise Ltd.",
+   "Axis Bank Ltd.",
+   "Bank of India",
+   "Bank of Maharashtra",
+   "Bosch Ltd.",
+   "Coforge Ltd.",
+   "Eicher Motors Ltd.",
+   "Eternal Ltd.",
+   "FSN E-Commerce Ventures Ltd.",
+   "GAIL (India) Ltd.",
+   "Glenmark Pharmaceuticals Ltd.",
+   "Hindustan Aeronautics Ltd.",
+   "Indian Hotels Co. Ltd.",
+   "InterGlobe Aviation Ltd.",
+   "Laurus Labs Ltd.",
+   "Mankind Pharma Ltd.",
+   "Marico Ltd.",
+   "Meesho Ltd.",
+   "Motilal Oswal Financial Services Ltd.",
+   "Samvardhana Motherson International Ltd.",
+   "Sun Pharmaceutical Industries Ltd.",
+   "Zydus Lifesciences Ltd."
+  ],
+  "week_52w_lows_nifty200": [
+   "Container Corporation of India Ltd.",
+   "Hindustan Copper Ltd.",
+   "Indian Railway Catering And Tourism Corporation Ltd.",
+   "NLC India Ltd.",
+   "Oil & Natural Gas Corporation Ltd.",
+   "PI Industries Ltd.",
+   "Patanjali Foods Ltd.",
+   "Supreme Industries Ltd.",
+   "Swiggy Ltd.",
+   "Vishal Mega Mart Ltd."
+  ]
+ },
+ "errors": [],
+ "base_day": "2026-12-08",
+ "sessions_loaded": 250,
+ "live_quotes": 497
+}
