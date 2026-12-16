@@ -1,0 +1,113 @@
+{
+ "run_date": "2026-12-16",
+ "mode": "flash-15:35-IST",
+ "sections": {
+  "breadth_n500_weekly": {
+   "gainers": 156,
+   "losers": 339,
+   "note": "Nifty 500 universe at 15:35 IST; the evening run computes all-NSE breadth"
+  },
+  "nifty100_top_gainers": [
+   {
+    "symbol": "SUNPHARMA",
+    "name": "Sun Pharmaceutical Industries Ltd.",
+    "weekly_pct": 6.22,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "HDFCLIFE",
+    "name": "HDFC Life Insurance Company Ltd.",
+    "weekly_pct": 5.36,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "LT",
+    "name": "Larsen & Toubro Ltd.",
+    "weekly_pct": 5.06,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "PIDILITIND",
+    "name": "Pidilite Industries Ltd.",
+    "weekly_pct": 4.48,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "M&M",
+    "name": "Mahindra & Mahindra Ltd.",
+    "weekly_pct": 3.65,
+    "deliv_week_vs_month": "evening run"
+   }
+  ],
+  "nifty100_top_losers": [
+   {
+    "symbol": "INFY",
+    "name": "Infosys Ltd.",
+    "weekly_pct": -10.22,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "HCLTECH",
+    "name": "HCL Technologies Ltd.",
+    "weekly_pct": -8.28,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "CANBK",
+    "name": "Canara Bank",
+    "weekly_pct": -7.26,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "UNIONBANK",
+    "name": "Union Bank of India",
+    "weekly_pct": -7.18,
+    "deliv_week_vs_month": "evening run"
+   },
+   {
+    "symbol": "PNB",
+    "name": "Punjab National Bank",
+    "weekly_pct": -6.87,
+    "deliv_week_vs_month": "evening run"
+   }
+  ],
+  "week_52w_highs_nifty200": [
+   "360 ONE WAM Ltd.",
+   "Apollo Hospitals Enterprise Ltd.",
+   "Axis Bank Ltd.",
+   "Bank of Maharashtra",
+   "Bosch Ltd.",
+   "Coforge Ltd.",
+   "Divi's Laboratories Ltd.",
+   "Eicher Motors Ltd.",
+   "Eternal Ltd.",
+   "FSN E-Commerce Ventures Ltd.",
+   "Glenmark Pharmaceuticals Ltd.",
+   "Hindustan Aeronautics Ltd.",
+   "InterGlobe Aviation Ltd.",
+   "Laurus Labs Ltd.",
+   "Mankind Pharma Ltd.",
+   "Marico Ltd.",
+   "Motilal Oswal Financial Services Ltd.",
+   "Samvardhana Motherson International Ltd.",
+   "Sun Pharmaceutical Industries Ltd.",
+   "Torrent Pharmaceuticals Ltd.",
+   "Zydus Lifesciences Ltd."
+  ],
+  "week_52w_lows_nifty200": [
+   "Container Corporation of India Ltd.",
+   "Hindustan Copper Ltd.",
+   "Indian Railway Catering And Tourism Corporation Ltd.",
+   "NLC India Ltd.",
+   "Oil & Natural Gas Corporation Ltd.",
+   "PI Industries Ltd.",
+   "Patanjali Foods Ltd.",
+   "Supreme Industries Ltd.",
+   "Vishal Mega Mart Ltd."
+  ]
+ },
+ "errors": [],
+ "base_day": "2026-12-09",
+ "sessions_loaded": 250,
+ "live_quotes": 497
+}
