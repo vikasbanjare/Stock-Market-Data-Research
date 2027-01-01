@@ -1,0 +1,553 @@
+{
+ "run_date": "2027-01-01",
+ "week_ending": "2027-01-01",
+ "sections": {
+  "market_breadth": {
+   "total_gainers": 984,
+   "total_losers": 1797,
+   "universe": "all NSE EQ-series stocks, weekly close vs close"
+  },
+  "nifty100_top_gainers": [
+   {
+    "symbol": "TRENT",
+    "name": "Trent Ltd.",
+    "weekly_pct": 6.6,
+    "weekly_pct_fri_to_fri": 6.6,
+    "deliv_week_vs_month": 0.6
+   },
+   {
+    "symbol": "BAJAJ-AUTO",
+    "name": "Bajaj Auto Ltd.",
+    "weekly_pct": 4.88,
+    "weekly_pct_fri_to_fri": 4.43,
+    "deliv_week_vs_month": 1.0
+   },
+   {
+    "symbol": "EICHERMOT",
+    "name": "Eicher Motors Ltd.",
+    "weekly_pct": 4.82,
+    "weekly_pct_fri_to_fri": 6.13,
+    "deliv_week_vs_month": 0.8
+   },
+   {
+    "symbol": "BOSCHLTD",
+    "name": "Bosch Ltd.",
+    "weekly_pct": 4.16,
+    "weekly_pct_fri_to_fri": -0.69,
+    "deliv_week_vs_month": 3.7
+   },
+   {
+    "symbol": "SOLARINDS",
+    "name": "Solar Industries India Ltd.",
+    "weekly_pct": 3.66,
+    "weekly_pct_fri_to_fri": 4.94,
+    "deliv_week_vs_month": 0.9
+   }
+  ],
+  "nifty100_top_losers": [
+   {
+    "symbol": "IDEA",
+    "name": "Vodafone Idea Ltd.",
+    "weekly_pct": -6.61,
+    "weekly_pct_fri_to_fri": -7.39,
+    "deliv_week_vs_month": 2.4
+   },
+   {
+    "symbol": "HAL",
+    "name": "Hindustan Aeronautics Ltd.",
+    "weekly_pct": -4.69,
+    "weekly_pct_fri_to_fri": -5.24,
+    "deliv_week_vs_month": 0.9
+   },
+   {
+    "symbol": "VBL",
+    "name": "Varun Beverages Ltd.",
+    "weekly_pct": -4.44,
+    "weekly_pct_fri_to_fri": -3.4,
+    "deliv_week_vs_month": 0.6
+   },
+   {
+    "symbol": "CGPOWER",
+    "name": "CG Power and Industrial Solutions Ltd.",
+    "weekly_pct": -3.94,
+    "weekly_pct_fri_to_fri": -3.6,
+    "deliv_week_vs_month": 1.1
+   },
+   {
+    "symbol": "CIPLA",
+    "name": "Cipla Ltd.",
+    "weekly_pct": -3.69,
+    "weekly_pct_fri_to_fri": -3.55,
+    "deliv_week_vs_month": 0.7
+   }
+  ],
+  "delivery_rising": [
+   {
+    "symbol": "CHOICEIN",
+    "name": "Choice International Ltd.",
+    "week_avg_pct": 46.19,
+    "month_avg_pct": 24.08,
+    "six_month_avg_pct": 34.17,
+    "ratio": 1.92,
+    "recent_listing": false
+   },
+   {
+    "symbol": "FACT",
+    "name": "Fertilisers and Chemicals Travancore Ltd.",
+    "week_avg_pct": 35.31,
+    "month_avg_pct": 24.82,
+    "six_month_avg_pct": 30.35,
+    "ratio": 1.42,
+    "recent_listing": false
+   },
+   {
+    "symbol": "ITI",
+    "name": "ITI Ltd.",
+    "week_avg_pct": 33.75,
+    "month_avg_pct": 24.31,
+    "six_month_avg_pct": 31.73,
+    "ratio": 1.39,
+    "recent_listing": false
+   },
+   {
+    "symbol": "AFCONS",
+    "name": "Afcons Infrastructure Ltd.",
+    "week_avg_pct": 45.29,
+    "month_avg_pct": 34.63,
+    "six_month_avg_pct": 43.02,
+    "ratio": 1.31,
+    "recent_listing": false
+   },
+   {
+    "symbol": "IDEA",
+    "name": "Vodafone Idea Ltd.",
+    "week_avg_pct": 28.89,
+    "month_avg_pct": 23.0,
+    "six_month_avg_pct": 27.5,
+    "ratio": 1.26,
+    "recent_listing": false
+   }
+  ],
+  "delivery_falling": [
+   {
+    "symbol": "TENNIND",
+    "name": "Tenneco Clean Air India Ltd.",
+    "week_avg_pct": 25.11,
+    "month_avg_pct": 56.54,
+    "six_month_avg_pct": 55.76,
+    "ratio": 0.44,
+    "recent_listing": false
+   },
+   {
+    "symbol": "PATANJALI",
+    "name": "Patanjali Foods Ltd.",
+    "week_avg_pct": 16.35,
+    "month_avg_pct": 34.75,
+    "six_month_avg_pct": 33.46,
+    "ratio": 0.47,
+    "recent_listing": false
+   },
+   {
+    "symbol": "JBMA",
+    "name": "JBM Auto Ltd.",
+    "week_avg_pct": 20.2,
+    "month_avg_pct": 38.67,
+    "six_month_avg_pct": 37.66,
+    "ratio": 0.52,
+    "recent_listing": false
+   },
+   {
+    "symbol": "OLECTRA",
+    "name": "Olectra Greentech Ltd.",
+    "week_avg_pct": 18.43,
+    "month_avg_pct": 35.66,
+    "six_month_avg_pct": 38.43,
+    "ratio": 0.52,
+    "recent_listing": false
+   },
+   {
+    "symbol": "JUBLINGREA",
+    "name": "Jubilant Ingrevia Ltd.",
+    "week_avg_pct": 28.2,
+    "month_avg_pct": 47.23,
+    "six_month_avg_pct": 49.8,
+    "ratio": 0.6,
+    "recent_listing": false
+   }
+  ],
+  "delivery_rising_candidates": [
+   {
+    "symbol": "CHOICEIN",
+    "name": "Choice International Ltd.",
+    "week_avg_pct": 46.19,
+    "month_avg_pct": 24.08,
+    "six_month_avg_pct": 34.17,
+    "ratio": 1.92,
+    "recent_listing": false
+   },
+   {
+    "symbol": "FACT",
+    "name": "Fertilisers and Chemicals Travancore Ltd.",
+    "week_avg_pct": 35.31,
+    "month_avg_pct": 24.82,
+    "six_month_avg_pct": 30.35,
+    "ratio": 1.42,
+    "recent_listing": false
+   },
+   {
+    "symbol": "ITI",
+    "name": "ITI Ltd.",
+    "week_avg_pct": 33.75,
+    "month_avg_pct": 24.31,
+    "six_month_avg_pct": 31.73,
+    "ratio": 1.39,
+    "recent_listing": false
+   },
+   {
+    "symbol": "AFCONS",
+    "name": "Afcons Infrastructure Ltd.",
+    "week_avg_pct": 45.29,
+    "month_avg_pct": 34.63,
+    "six_month_avg_pct": 43.02,
+    "ratio": 1.31,
+    "recent_listing": false
+   },
+   {
+    "symbol": "IDEA",
+    "name": "Vodafone Idea Ltd.",
+    "week_avg_pct": 28.89,
+    "month_avg_pct": 23.0,
+    "six_month_avg_pct": 27.5,
+    "ratio": 1.26,
+    "recent_listing": false
+   },
+   {
+    "symbol": "COHANCE",
+    "name": "Cohance Lifesciences Ltd.",
+    "week_avg_pct": 41.57,
+    "month_avg_pct": 33.57,
+    "six_month_avg_pct": 42.93,
+    "ratio": 1.24,
+    "recent_listing": false
+   },
+   {
+    "symbol": "SWIGGY",
+    "name": "Swiggy Ltd.",
+    "week_avg_pct": 28.48,
+    "month_avg_pct": 23.02,
+    "six_month_avg_pct": 37.0,
+    "ratio": 1.24,
+    "recent_listing": false
+   },
+   {
+    "symbol": "TRITURBINE",
+    "name": "Triveni Turbine Ltd.",
+    "week_avg_pct": 54.27,
+    "month_avg_pct": 43.62,
+    "six_month_avg_pct": 47.68,
+    "ratio": 1.24,
+    "recent_listing": false
+   },
+   {
+    "symbol": "ABBOTINDIA",
+    "name": "Abbott India Ltd.",
+    "week_avg_pct": 62.08,
+    "month_avg_pct": 50.48,
+    "six_month_avg_pct": 55.01,
+    "ratio": 1.23,
+    "recent_listing": false
+   },
+   {
+    "symbol": "ADANIPOWER",
+    "name": "Adani Power Ltd.",
+    "week_avg_pct": 50.63,
+    "month_avg_pct": 41.71,
+    "six_month_avg_pct": 39.97,
+    "ratio": 1.21,
+    "recent_listing": false
+   },
+   {
+    "symbol": "ANTHEM",
+    "name": "Anthem Biosciences Ltd.",
+    "week_avg_pct": 59.36,
+    "month_avg_pct": 49.22,
+    "six_month_avg_pct": 54.48,
+    "ratio": 1.21,
+    "recent_listing": false
+   },
+   {
+    "symbol": "ZENTEC",
+    "name": "Zen Technologies Ltd.",
+    "week_avg_pct": 40.06,
+    "month_avg_pct": 33.19,
+    "six_month_avg_pct": 36.81,
+    "ratio": 1.21,
+    "recent_listing": false
+   },
+   {
+    "symbol": "ANANTRAJ",
+    "name": "Anant Raj Ltd.",
+    "week_avg_pct": 48.56,
+    "month_avg_pct": 40.51,
+    "six_month_avg_pct": 40.41,
+    "ratio": 1.2,
+    "recent_listing": false
+   },
+   {
+    "symbol": "CONCORDBIO",
+    "name": "Concord Biotech Ltd.",
+    "week_avg_pct": 58.59,
+    "month_avg_pct": 48.69,
+    "six_month_avg_pct": 47.38,
+    "ratio": 1.2,
+    "recent_listing": false
+   },
+   {
+    "symbol": "APOLLOTYRE",
+    "name": "Apollo Tyres Ltd.",
+    "week_avg_pct": 61.27,
+    "month_avg_pct": 51.41,
+    "six_month_avg_pct": 48.8,
+    "ratio": 1.19,
+    "recent_listing": false
+   }
+  ],
+  "delivery_falling_candidates": [
+   {
+    "symbol": "TENNIND",
+    "name": "Tenneco Clean Air India Ltd.",
+    "week_avg_pct": 25.11,
+    "month_avg_pct": 56.54,
+    "six_month_avg_pct": 55.76,
+    "ratio": 0.44,
+    "recent_listing": false
+   },
+   {
+    "symbol": "PATANJALI",
+    "name": "Patanjali Foods Ltd.",
+    "week_avg_pct": 16.35,
+    "month_avg_pct": 34.75,
+    "six_month_avg_pct": 33.46,
+    "ratio": 0.47,
+    "recent_listing": false
+   },
+   {
+    "symbol": "JBMA",
+    "name": "JBM Auto Ltd.",
+    "week_avg_pct": 20.2,
+    "month_avg_pct": 38.67,
+    "six_month_avg_pct": 37.66,
+    "ratio": 0.52,
+    "recent_listing": false
+   },
+   {
+    "symbol": "OLECTRA",
+    "name": "Olectra Greentech Ltd.",
+    "week_avg_pct": 18.43,
+    "month_avg_pct": 35.66,
+    "six_month_avg_pct": 38.43,
+    "ratio": 0.52,
+    "recent_listing": false
+   },
+   {
+    "symbol": "EMAMILTD",
+    "name": "Emami Ltd.",
+    "week_avg_pct": 35.0,
+    "month_avg_pct": 58.71,
+    "six_month_avg_pct": 55.79,
+    "ratio": 0.6,
+    "recent_listing": false
+   },
+   {
+    "symbol": "JUBLINGREA",
+    "name": "Jubilant Ingrevia Ltd.",
+    "week_avg_pct": 28.2,
+    "month_avg_pct": 47.23,
+    "six_month_avg_pct": 49.8,
+    "ratio": 0.6,
+    "recent_listing": false
+   },
+   {
+    "symbol": "TEGA",
+    "name": "Tega Industries Ltd.",
+    "week_avg_pct": 29.49,
+    "month_avg_pct": 47.2,
+    "six_month_avg_pct": 46.58,
+    "ratio": 0.62,
+    "recent_listing": false
+   },
+   {
+    "symbol": "VOLTAS",
+    "name": "Voltas Ltd.",
+    "week_avg_pct": 25.51,
+    "month_avg_pct": 40.28,
+    "six_month_avg_pct": 40.37,
+    "ratio": 0.63,
+    "recent_listing": false
+   },
+   {
+    "symbol": "TEJASNET",
+    "name": "Tejas Networks Ltd.",
+    "week_avg_pct": 18.69,
+    "month_avg_pct": 29.23,
+    "six_month_avg_pct": 27.62,
+    "ratio": 0.64,
+    "recent_listing": false
+   },
+   {
+    "symbol": "GABRIEL",
+    "name": "Gabriel India Ltd.",
+    "week_avg_pct": 29.68,
+    "month_avg_pct": 45.96,
+    "six_month_avg_pct": 37.67,
+    "ratio": 0.65,
+    "recent_listing": false
+   },
+   {
+    "symbol": "SUMICHEM",
+    "name": "Sumitomo Chemical India Ltd.",
+    "week_avg_pct": 30.97,
+    "month_avg_pct": 47.94,
+    "six_month_avg_pct": 48.13,
+    "ratio": 0.65,
+    "recent_listing": false
+   },
+   {
+    "symbol": "TBOTEK",
+    "name": "TBO Tek Ltd.",
+    "week_avg_pct": 34.55,
+    "month_avg_pct": 52.86,
+    "six_month_avg_pct": 50.14,
+    "ratio": 0.65,
+    "recent_listing": false
+   },
+   {
+    "symbol": "VOGL",
+    "name": "Vedanta Oil and Gas Ltd.",
+    "week_avg_pct": 33.82,
+    "month_avg_pct": 47.98,
+    "six_month_avg_pct": 41.35,
+    "ratio": 0.7,
+    "recent_listing": false
+   },
+   {
+    "symbol": "GMDCLTD",
+    "name": "Gujarat Mineral Development Corporation Ltd.",
+    "week_avg_pct": 24.69,
+    "month_avg_pct": 34.01,
+    "six_month_avg_pct": 34.77,
+    "ratio": 0.73,
+    "recent_listing": false
+   },
+   {
+    "symbol": "KIRLOSBROS",
+    "name": "Kirloskar Brothers Ltd.",
+    "week_avg_pct": 32.1,
+    "month_avg_pct": 44.06,
+    "six_month_avg_pct": 43.37,
+    "ratio": 0.73,
+    "recent_listing": false
+   }
+  ],
+  "week_52w_highs_nifty200": [
+   "360 ONE WAM Ltd.",
+   "Billionbrains Garage Ventures Ltd.",
+   "Biocon Ltd.",
+   "Divi's Laboratories Ltd.",
+   "Eicher Motors Ltd.",
+   "Eternal Ltd.",
+   "FSN E-Commerce Ventures Ltd.",
+   "Glenmark Pharmaceuticals Ltd.",
+   "Laurus Labs Ltd.",
+   "Meesho Ltd.",
+   "Motilal Oswal Financial Services Ltd.",
+   "Sun Pharmaceutical Industries Ltd."
+  ],
+  "week_52w_lows_nifty200": [
+   "Adani Total Gas Ltd.",
+   "Ashok Leyland Ltd.",
+   "Astral Ltd.",
+   "Bosch Ltd.",
+   "Coal India Ltd.",
+   "Cochin Shipyard Ltd.",
+   "Container Corporation of India Ltd.",
+   "Godfrey Phillips India Ltd.",
+   "Hindustan Copper Ltd.",
+   "Indian Railway Catering And Tourism Corporation Ltd.",
+   "Indus Towers Ltd.",
+   "Jio Financial Services Ltd.",
+   "Jubilant Foodworks Ltd.",
+   "KEI Industries Ltd.",
+   "NLC India Ltd.",
+   "NMDC Ltd.",
+   "National Aluminium Co. Ltd.",
+   "Oil & Natural Gas Corporation Ltd.",
+   "PI Industries Ltd.",
+   "Page Industries Ltd.",
+   "Patanjali Foods Ltd.",
+   "REC Ltd.",
+   "Rail Vikas Nigam Ltd.",
+   "SBI Cards and Payment Services Ltd.",
+   "Steel Authority of India Ltd.",
+   "Supreme Industries Ltd.",
+   "Suzlon Energy Ltd.",
+   "Tata Motors Passenger Vehicles Ltd.",
+   "Tata Power Co. Ltd.",
+   "Tata Steel Ltd.",
+   "Tech Mahindra Ltd.",
+   "Tube Investments of India Ltd.",
+   "UPL Ltd.",
+   "Vedanta Ltd.",
+   "Waaree Energies Ltd."
+  ],
+  "fii_fno_week": {
+   "index futures": -6597.28,
+   "index options": -22673.94,
+   "stock futures": 5349.48,
+   "stock options": 410.07
+  },
+  "fii_fno_days_covered": [
+   "2027-01-01",
+   "2026-12-31",
+   "2026-12-30",
+   "2026-12-29",
+   "2026-12-28"
+  ],
+  "fii_fno_note": "Net buy-sell per segment from NSE daily fii_stats files. DII F&O and YTD splits still come from Trendlyne or user upload.",
+  "upcoming_nifty50_results": [],
+  "fii_dii_daily_raw": [
+   {
+    "buyValue": "9280.52",
+    "category": "DII",
+    "date": "01-Jan-2027",
+    "netValue": "-1215.61",
+    "sellValue": "10496.13"
+   },
+   {
+    "buyValue": "1312.25",
+    "category": "FII/FPI",
+    "date": "01-Jan-2027",
+    "netValue": "-683.65",
+    "sellValue": "1995.9"
+   }
+  ],
+  "fii_dii_week_cash": {
+   "fii_net_cr": 6468.85,
+   "dii_net_cr": 10.33,
+   "days_covered": [
+    "2027-01-01",
+    "2026-12-31",
+    "2026-12-30",
+    "2026-12-29",
+    "2026-12-28"
+   ],
+   "note": "Complete only if all 5 sessions are covered by daily captures"
+  }
+ },
+ "errors": [
+  "index closes: ind_close_all unavailable for 2027-01-01 or 2026-12-25 (older files may be purged; Yahoo covers this)"
+ ],
+ "sessions_loaded": 250,
+ "latest_session": "2027-01-01",
+ "window_base_day": "2026-12-28"
+}
